@@ -2,7 +2,6 @@
 
 <!-- Header -->
 <h1>👨‍💻 Itay | Fullstack Developer</h1>
-<h4>Founder of ItayOst</h4>
 
 </div>
 
