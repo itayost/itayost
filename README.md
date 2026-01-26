@@ -10,11 +10,9 @@
 
 ### 👋 About Me
 
-I'm a fullstack developer with a passion for building digital solutions that help small businesses thrive. With a software engineering degree and hands-on experience across web and mobile development, I specialize in creating custom websites, applications, and management systems.
-
+- 💼 Founder of **ItayOst** — a digital solutions company
 - 🔭 Currently building a trainee management system for a boutique soccer academy ⚽
 - 🌱 Learning AI coding tools and automation workflows
-- 💼 Founder of **ItayOst** — a digital solutions company
 - 🏔️ When I'm not coding, you'll find me on a hiking trail
 
 ---
@@ -66,17 +64,6 @@ I'm a fullstack developer with a passion for building digital solutions that hel
   <a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma" alt="Figma"/></a>
   <a href="https://www.electronjs.org"><img src="https://skillicons.dev/icons?i=electron" alt="Electron"/></a>
 </p>
-
----
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=itayost&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=itayost&theme=tokyonight&hide_border=true&background=0D1117" width="49%"/>
-
-</div>
 
 ---
 
