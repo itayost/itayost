@@ -1,7 +1,8 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Itay%20|%20Fullstack%20Developer&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Founder%20of%20ItayOst&descAlignY=52&descSize=18" width="100%"/>
+<!-- Header -->
+<h1>👨‍💻 Itay | Fullstack Developer</h1>
+<h4>Founder of ItayOst • Building digital solutions for small businesses</h4>
 
 <!-- Profile Views & Social Badges -->
 <p>
@@ -22,30 +23,21 @@
 
 ---
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Building+digital+solutions+for+SMBs;Turning+ideas+into+elegant+code;Let's+build+something+amazing+%F0%9F%9A%80" alt="Typing SVG" />
-</h3>
-
----
-
 ### 🎯 What I'm Focused On
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://img.icons8.com/fluency/48/rocket.png" width="40"/>
-      <br/><strong>Building</strong>
-      <br/><sub>Trainee management system for a boutique soccer academy ⚽</sub>
+      <h4>🚀 Building</h4>
+      <sub>Trainee management system for a boutique soccer academy ⚽</sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://img.icons8.com/fluency/48/brain.png" width="40"/>
-      <br/><strong>Learning</strong>
-      <br/><sub>AI coding tools & automation workflows</sub>
+      <h4>🧠 Learning</h4>
+      <sub>AI coding tools & automation workflows</sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://img.icons8.com/fluency/48/mountain.png" width="40"/>
-      <br/><strong>Outside Code</strong>
-      <br/><sub>Exploring hiking trails 🏔️</sub>
+      <h4>🏔️ Outside Code</h4>
+      <sub>Exploring hiking trails</sub>
     </td>
   </tr>
 </table>
@@ -138,5 +130,6 @@
 
 ---
 
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<div align="center">
+  <sub>💡 Let's build something amazing together</sub>
+</div>
